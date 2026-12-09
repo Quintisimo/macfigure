@@ -3,7 +3,7 @@ module github.com/quintisimo/macfigure
 go 1.26.0
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/apple/pkl-go v0.14.0
 	github.com/charmbracelet/huh v1.0.1
 	github.com/charmbracelet/huh/spinner v0.0.0-20251124111010-6575a6e28cb3
